@@ -37,3 +37,13 @@ const obj = { ...obj1, ...obj2 };
 console.log(obj);
 
 //? for condition
+
+//part3
+// destructuring of array and obj
+//obj destructuring
+const course = {
+  i: "princy",
+  p: "yiu",
+};
+const { i, p: T } = course;
+console.log(course);
